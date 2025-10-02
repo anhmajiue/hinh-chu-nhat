@@ -1,0 +1,14 @@
+D:\Test\lophinhchunhat\lophinhchunhat\bin\Debug\net8.0\lophinhchunhat.exe
+D:\Test\lophinhchunhat\lophinhchunhat\bin\Debug\net8.0\lophinhchunhat.deps.json
+D:\Test\lophinhchunhat\lophinhchunhat\bin\Debug\net8.0\lophinhchunhat.runtimeconfig.json
+D:\Test\lophinhchunhat\lophinhchunhat\bin\Debug\net8.0\lophinhchunhat.dll
+D:\Test\lophinhchunhat\lophinhchunhat\bin\Debug\net8.0\lophinhchunhat.pdb
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.AssemblyInfoInputs.cache
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.AssemblyInfo.cs
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.csproj.CoreCompileInputs.cache
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.dll
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\refint\lophinhchunhat.dll
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.pdb
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\lophinhchunhat.genruntimeconfig.cache
+D:\Test\lophinhchunhat\lophinhchunhat\obj\Debug\net8.0\ref\lophinhchunhat.dll
